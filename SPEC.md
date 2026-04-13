@@ -67,7 +67,7 @@
 ### 3.1 核心功能
 
 1. **Markdown 渲染**
-   - 使用 `marked` 库解析 Markdown（与 @chenglou/pretext demo 相同）
+   - 使用 `markdown-it` 库解析 Markdown
    - 支持基础语法: 标题、列表、粗体、斜体、代码块、链接、图片、引用、删除线
 
 2. **实时预览**
@@ -112,10 +112,8 @@ interface Message {
 
 - **框架**: Vue 3 (Composition API)
 - **构建工具**: Vite
-- **Markdown解析**: marked (与 @chenglou/pretext demo 相同的解析器)
+- **Markdown解析**: markdown-it
 - **样式**: 原生CSS (不引入UI库)
-
-**注意**: @chenglou/pretext 是底层文本测量/布局引擎，非直接Markdown渲染器。本应用使用 marked 解析 Markdown（与 pretext demo 相同），渲染到 DOM 元素。
 
 ## 5. 验收标准
 

@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { ref, computed } from 'vue'
-import { marked } from 'marked'
+import MarkdownIt from 'markdown-it'
 
 interface Message {
   id: string
@@ -14,14 +14,16 @@ const localInput = ref('')
 const messages = ref<Message[]>([])
 const copiedId = ref<string | null>(null)
 
-marked.setOptions({
-  gfm: true,
+const md = new MarkdownIt({
+  html: true,
+  linkify: true,
+  typographer: true,
   breaks: true
 })
 
 function parseMarkdown(content: string): string {
   if (!content.trim()) return ''
-  return marked.parse(content) as string
+  return md.render(content)
 }
 
 function generateId(): string {
