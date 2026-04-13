@@ -1,47 +1,74 @@
 # pretext-md-starter
 
-Markdown Chat - A Vue 3 + Vite web application for testing and previewing Markdown rendering effects.
+Markdown Chat / Markdown 聊天应用
 
-## Dual Tech Stack
+[![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+## Overview / 概述
+
+A Vue 3 + Vite web application for testing and previewing Markdown rendering effects.
+
+Vue 3 + Vite 技术栈的 Web 应用，用于测试和预览 Markdown 渲染效果。
+
+## Dual Tech Stack / 双技术栈
 
 This project demonstrates two different Markdown parsing implementations:
+
+本项目展示了两种不同的 Markdown 解析实现：
 
 | Branch | Parser | Description |
 |--------|--------|-------------|
 | `main` | [marked](https://www.npmjs.com/package/marked) | Fast, lightweight Markdown parser |
 | `traditional` | [markdown-it](https://www.npmjs.com/package/markdown-it) | Rich feature set, extensible parser |
 
-## Features
+| 分支 | 解析器 | 描述 |
+|------|--------|------|
+| `main` | [marked](https://www.npmjs.com/package/marked) | 快速、轻量级的 Markdown 解析器 |
+| `traditional` | [markdown-it](https://www.npmjs.com/package/markdown-it) | 功能丰富、可扩展的解析器 |
 
-- Real-time Markdown preview
-- Left panel: Chat message display
-- Right panel: Dual input areas (Remote/AI and Local)
-- Ctrl+Enter to send message
-- Copy to clipboard functionality
-- Dark theme UI
+## Features / 功能特点
 
-## Getting Started
+- Real-time Markdown preview / Markdown 实时预览
+- Left panel: Chat message display / 左侧：聊天消息展示
+- Right panel: Dual input areas (Remote/AI and Local) / 右侧：双输入区域（远程/AI 和本地）
+- Ctrl+Enter to send message / Ctrl+Enter 发送消息
+- Copy to clipboard functionality / 复制到剪贴板
+- Dark theme UI / 深色主题界面
 
-### Install dependencies
+## Getting Started / 开始使用
+
+### Install dependencies / 安装依赖
 
 ```bash
 npm install
 ```
 
-### Run development server
+### Run development server / 运行开发服务器
 
 ```bash
 npm run dev
 ```
 
-### Build for production
+### Build for production / 构建生产版本
 
 ```bash
 npm run build
 ```
 
-## Tech Stack
+### Preview production build / 预览生产构建
+
+```bash
+npm run preview
+```
+
+## Tech Stack / 技术栈
 
 - **Framework**: Vue 3 (Composition API)
 - **Build Tool**: Vite
-- **Markdown Parser**: marked (main branch)
+- **Markdown Parser**: marked (main branch) / markdown-it (traditional branch)
+
+## License / 许可证
+
+MIT License - see [LICENSE](LICENSE) file for details.
+
+MIT 许可证 - 详见 [LICENSE](LICENSE) 文件。
