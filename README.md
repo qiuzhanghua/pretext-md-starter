@@ -18,12 +18,12 @@ This project demonstrates two different Markdown parsing implementations:
 
 | Branch | Parser | Description |
 |--------|--------|-------------|
-| `main` | [marked](https://www.npmjs.com/package/marked) | Fast, lightweight Markdown parser |
+| `main` | [pretext](https://www.npmjs.com/package/@chenglou/pretext) | Fast, lightweight Markdown render |
 | `traditional` | [markdown-it](https://www.npmjs.com/package/markdown-it) | Rich feature set, extensible parser |
 
 | 分支 | 解析器 | 描述 |
 |------|--------|------|
-| `main` | [marked](https://www.npmjs.com/package/marked) | 快速、轻量级的 Markdown 解析器 |
+| `main` | [pretext](https://www.npmjs.com/package/@chenglou/pretext) | 快速、轻量级的 Markdown 渲染器 |
 | `traditional` | [markdown-it](https://www.npmjs.com/package/markdown-it) | 功能丰富、可扩展的解析器 |
 
 ## Features / 功能特点
